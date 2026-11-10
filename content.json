@@ -120,10 +120,10 @@
       "focus": "25%"
     },
     {
-      "label": "Plan a Visit",
-      "hidden": true,
+      "label": "Enter Your Zip Code",
+      "hidden": false,
       "icon": "pin",
-      "url": "https://www.google.com/maps/search/?api=1&query=Desert+Edge+High+School+15778+W+Yuma+Rd+Goodyear+AZ+85338",
+      "url": "https://purposearizona.com/page/895?WorkflowTypeSlug=where-do-you-live",
       "image": "/photos/19742.jpg",
       "focus": "50%"
     }
