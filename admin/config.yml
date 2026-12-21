@@ -6,7 +6,7 @@
 
 backend:
   name: github
-  repo: davidmetzger92/Purpose-church-app   # owner/repo
+  repo: adminpurposearizona/Purpose-church-app   # owner/repo
   branch: main
   # base_url points at your free login relay (Cloudflare Worker).
   base_url: https://sveltia-cms-auth.david-metzger92.workers.dev
