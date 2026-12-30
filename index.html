@@ -186,6 +186,65 @@
 
   <nav class="bands" id="js-bands"></nav>
 
+  <!-- AWAKE AZ reading plan -->
+  <style>
+    .app .disc.awake-plan {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      --d: url('photos/awake-az.jpg');
+      --dpy: 50%;
+    }
+    .app .disc.awake-plan::after {
+      background: linear-gradient(90deg, rgba(8,11,15,.88) 0%, rgba(8,11,15,.78) 70%, rgba(8,11,15,.35) 100%);
+    }
+    .app .awake-plan .disc-h {
+      font-size: 24px;
+    }
+    .app .awake-plan .disc-p {
+      max-width: none;
+      color: #e1e7ec;
+      font-size: 13.5px;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .app .awake-plan .awake-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 11px 18px;
+      border: 1px solid #fff;
+      border-radius: 12px;
+      background: #fff;
+      color: var(--bg);
+      font-family: 'Archivo', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: .03em;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .app .awake-plan .awake-button:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 3px;
+    }
+    .app .awake-plan .awake-button svg {
+      width: 16px;
+      height: 16px;
+    }
+  </style>
+  <section class="disc awake-plan" id="awake-plan" aria-labelledby="awake-plan-title">
+    <h2 class="disc-h" id="awake-plan-title">AWAKE AZ</h2>
+    <div class="disc-r"></div>
+    <p class="disc-p">AWAKE AZ is a journey of asking God to awaken revival in our hearts through desperation, repentance, prayer, and brokenhearted boldness. This YouVersion reading plan from Christ’s Church of the Valley (CCV) guides you through Scripture, reflection, and practical steps.</p>
+    <a class="awake-button" href="https://www.bible.com/reading-plans/81005-awake-az" target="_blank" rel="noopener">Start the Reading Plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  </section>
+
   <section class="disc" id="js-disc">
     <h2 class="disc-h" id="js-disc-h"></h2>
     <div class="disc-r"></div>
